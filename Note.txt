@@ -1,0 +1,20 @@
+To download sumo:
+https://eclipse.dev/sumo/
+
+To download OMNeT++:
+https://omnetpp.org/
+Extract to C:\omnetpp-6.3.0
+./configure
+make -j$(nproc)
+omnetpp
+Press ctrl+B in your keyboard smol
+Wait until it compiles without error smol
+
+Now we want to create a project workspace smol. I lub you
+Open Terminal then copy paste the line below:
+python "$env:SUMO_HOME\tools\osmWebWizard.py"
+Here is the map le smol
+
+Now we want to map the MRT Phileo Damansara track based on the coordinate. I just show demo on how you do it
+Ok, big actually don't really know how, need to yanjiu first. So will continue in next video
+HEHEHEHE I LUB U SEE YOU IN NEXT VIDEO

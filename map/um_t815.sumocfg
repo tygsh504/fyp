@@ -1,0 +1,12 @@
+<configuration>
+    <input>
+        <net-file value="um_t815.net.xml"/>
+        <route-files value="t815_bus.rou.xml,background.rou.xml"/>
+        <additional-files value="um_t815.poly.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="600"/>
+        <step-length value="0.1"/>
+    </time>
+</configuration>

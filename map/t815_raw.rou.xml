@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-17 20:08:31.909704 by Eclipse SUMO tracemapper.py v1_28_0+0000-daf91b55789
+  options: -n um_t815.net.xml -t t815_trace.txt -o t815_raw.rou.xml <doubleminus>geo <doubleminus>direction <doubleminus>air-dist-factor 5.0 <doubleminus>fill-gaps 500
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <route id="t815_bus" edges="1558826435#0 -243732430"/>
+</routes>
